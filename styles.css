@@ -1,0 +1,163 @@
+:root {
+    --bg-color: #0f172a;
+    --surface-color: #1e293b;
+    --primary-color: #38bdf8;
+    --text-main: #f8fafc;
+    --text-muted: #cbd5e1;
+    --border-color: #334155;
+    --danger-color: #ef4444;
+    --success-color: #10b981;
+    --warning-color: #f59e0b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* Cabecera */
+header {
+    background-color: var(--surface-color);
+    padding: 2rem;
+    text-align: center;
+    border-bottom: 2px solid var(--border-color);
+}
+
+header h1 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+/* Navegación (Pestañas) */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: var(--surface-color);
+    padding: 0 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-bottom: 3px solid transparent;
+}
+
+.tab-btn:hover {
+    color: var(--primary-color);
+    background-color: rgba(56, 189, 248, 0.1);
+}
+
+.tab-btn.active {
+    color: var(--primary-color);
+    border-bottom: 3px solid var(--primary-color);
+}
+
+/* Contenido de las pestañas */
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.tab-content {
+    display: none;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tarjetas y Secciones */
+.card {
+    background-color: var(--surface-color);
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--border-color);
+}
+
+h2 { color: var(--primary-color); margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; }
+h3 { color: #fff; margin: 1.5rem 0 1rem; }
+p { margin-bottom: 1rem; color: var(--text-muted); }
+ul, ol { margin-left: 2rem; margin-bottom: 1rem; color: var(--text-muted); }
+li { margin-bottom: 0.5rem; }
+
+/* Estilos específicos DAFO */
+.dafo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.dafo-item {
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid;
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.dafo-item.deb { border-color: var(--danger-color); }
+.dafo-item.for { border-color: var(--success-color); }
+.dafo-item.ame { border-color: var(--warning-color); }
+.dafo-item.opo { border-color: var(--primary-color); }
+
+/* Zonas de aprendizaje */
+.zone-box { padding: 1rem; border-radius: 8px; margin-bottom: 1rem; }
+.zone-confort { background-color: rgba(16, 185, 129, 0.1); border: 1px solid var(--success-color); }
+.zone-learning { background-color: rgba(56, 189, 248, 0.1); border: 1px solid var(--primary-color); }
+.zone-panic { background-color: rgba(239, 68, 68, 0.1); border: 1px solid var(--danger-color); }
+
+/* Citas (Noticia IA) */
+blockquote {
+    background-color: rgba(0,0,0,0.2);
+    border-left: 4px solid var(--warning-color);
+    padding: 1rem 1.5rem;
+    margin: 1.5rem 0;
+    font-style: italic;
+}
+
+/* Tablas */
+.table-container { overflow-x: auto; margin-bottom: 2rem; }
+table { width: 100%; border-collapse: collapse; text-align: left; background-color: var(--surface-color); }
+th, td { padding: 1rem; border: 1px solid var(--border-color); }
+th { background-color: rgba(255,255,255,0.05); color: var(--primary-color); font-weight: 600; }
+tr:nth-child(even) { background-color: rgba(0,0,0,0.1); }
+td { color: var(--text-muted); }
+
+/* Highlight conclusions */
+.conclusions {
+    background: linear-gradient(145deg, var(--surface-color), #0f172a);
+    border: 2px solid var(--primary-color);
+}

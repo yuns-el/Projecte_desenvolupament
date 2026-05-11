@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Younes El Hailoufi - Proyecto de Desarrollo Personal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Proyecto de Desarrollo Personal</h1>
+        <p>Younes El Hailoufi | Desarrollo de Aplicaciones Multiplataforma</p>
+    </header>
+
+    <nav id="navbar">
+        <button class="tab-btn active" onclick="openTab('inicio', event)">1. Punto de Partida y Rutas</button>
+        <button class="tab-btn" onclick="openTab('zonas', event)">2. Zonas y Habilidades</button>
+        <button class="tab-btn" onclick="openTab('dafo', event)">3. Metas y DAFO</button>
+        <button class="tab-btn" onclick="openTab('ple', event)">4. Ecosistema (PLE)</button>
+        <button class="tab-btn" onclick="openTab('identidad', event)">5. Identidad y Marca</button>
+        <button class="tab-btn" onclick="openTab('conclusiones', event)">6. Conclusiones</button>
+    </nav>
+
+    <main>
+        <section id="inicio" class="tab-content active">
+            <div class="card">
+                <h2>1. ¿Cuál es el punto de partida?</h2>
+                <p>Estoy en una situación en la que estoy bastante indeciso, pero lo que estoy seguro es que con este trabajo quiero por lo menos intentar dejar por escrito la ruta que más quiero seguir. Mi nombre es Younes y lo que quiero conseguir la verdad que no está muy lejos de la realidad: mi objetivo es terminar los estudios para poder conseguir un trabajo estable y poder empezar mi vida independiente.</p>
+                <p>Actualmente estoy estudiando un grado superior de desarrollo de aplicaciones multiplataforma además de que soy técnico en telecomunicaciones. A corto plazo lo que más quiero es poder finalizar mis estudios sin complicaciones y a largo plazo poder tener un trabajo estable y bien remunerado. He elegido este formato porque para mí es el más simple y el que más acostumbrado estoy, tampoco me gusta hablar frente a una cámara por lo tanto esa opción está descartada.</p>
+            </div>
+
+            <div class="card">
+                <h2>2. Mis rutas posibles</h2>
+                <p>Al finalizar mis estudios tengo 3 rutas posibles a seguir:</p>
+                <ul>
+                    <li><strong>Ruta A:</strong> Terminar el grado superior y hacer el curso de especialización de IA y Big Data para salir al mundo laboral.</li>
+                    <li><strong>Ruta B:</strong> Terminar el grado superior y acceder a la Ingeniería informática.</li>
+                    <li><strong>Ruta C:</strong> Terminar el grado superior y opositar para Mosso d'Esquadra (esta es la opción con el cambio más radical pero la que menos me desagrada si tuviese que cambiar de campo).</li>
+                </ul>
+                <p>Estas 3 rutas tienen la misma base principal la cual es terminar el grado superior ya que es el requisito principal para poder seguir desarrollando mi carrera. Las 3 rutas tienen un nivel diferente de compromiso; para mí la que veo más difícil sería la ruta B ya que el compromiso y disciplina para no solo poder finalizar la ingeniería sino solo con el hecho de decidirse a matricularte es muy difícil.</p>
+                
+                <h3>El contexto actual y mis miedos</h3>
+                <blockquote>
+                    <strong>INTELIGENCIA ARTIFICIAL > La IA se come a los programadores más jóvenes:</strong><br>
+                    "Antes cursabas dos años de FP y tenías cuatro empresas esperando para contratarte, ahora es distinto". A medida que las empresas abrazan esta nueva tecnología en sus procesos diarios, los recién graduados luchan por demostrar su utilidad en el mercado.<br>
+                    <em><a href="https://elpais.com/economia/negocios/2025-10-10/la-ia-se-come-a-los-programadores-mas-jovenes-antes-cursabas-dos-anos-de-fp-y-tenias-cuatro-empresas-esperando-para-contratarte-ahora-es-distinto.html" target="_blank" style="color: var(--primary-color);">Fuente: El País</a></em>
+                </blockquote>
+                <p>Ahora mismo este es el peor de los casos que puede ocurrir y que mayor miedo me está generando ahora mismo, al pensar que estoy ya llegando demasiado tarde al sector y que los aprendizajes de clase están muy atrasados respecto lo que las empresas buscan. El titular de esta noticia y miles más que circulan por todo el mundo empeora mucho más la situación. Es algo que me he estado planteando mucho tiempo, de que si al terminar el ciclo podré encontrar trabajo o ya será demasiado tarde para los juniors.</p>
+                <p>Además que es un sector con mucha demanda pero también muchísima competencia, y si ya recortas en gran parte la demanda entonces será mucho más difícil encontrar trabajo. Por eso estoy dudando de realizar la opción de ingeniería informática, ya que pienso que si la hago perderé demasiado tiempo y cuando me vaya a incorporar al mundo laboral ya no habrán puestos, y a la vez es por eso que no descarto la opción de opositar.</p>
+            </div>
+        </section>
+
+        <section id="zonas" class="tab-content">
+            <div class="card">
+                <h2>3. Mi zona de confort y aprendizaje</h2>
+                <p>Si tuviese que hacer un esquema de mis zonas ahora mismo, sería el siguiente:</p>
+                
+                <div class="zone-box zone-confort">
+                    <h3 style="margin-top:0; color: var(--success-color);">Zona de Confort</h3>
+                    <p>Todo lo relacionado con el hardware, arreglar cosas, montar y desmontar ordenadores, y la programación básica a la que ya estoy acostumbrado por el ciclo. Aquí me siento seguro porque es lo que sé hacer.</p>
+                </div>
+
+                <div class="zone-box zone-learning">
+                    <h3 style="margin-top:0; color: var(--primary-color);">Zona de Aprendizaje</h3>
+                    <p>Empezar a tocar en profundidad las bases de datos complejas, entender cómo programar Inteligencia Artificial o soltarme a hablar en inglés técnico. Son cosas que me cuestan pero sé que puedo con ellas si me esfuerzo.</p>
+                </div>
+
+                <div class="zone-box zone-panic">
+                    <h3 style="margin-top:0; color: var(--danger-color);">Zona de Pánico</h3>
+                    <p>Tener que hablar en público, exponerme frente a una cámara (como ya comenté, es algo que descarto totalmente) o enfrentarme a un mercado laboral donde no me contraten porque la IA hace mi trabajo.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Habilidades a trabajar</h2>
+                <p>De cara a mejorar, ubicaría estas habilidades que quiero trabajar:</p>
+                <ul>
+                    <li><strong>3 Habilidades humanas:</strong> Gestión de la frustración (a veces me agobio bastante pensando en el futuro), adaptabilidad al cambio (vital con todo esto de la IA), y proactividad.</li>
+                    <li><strong>2 Hard skills:</strong> Inteligencia Artificial aplicada al código y manejo avanzado de Bases de Datos (Big Data).</li>
+                    <li><strong>2 Soft skills:</strong> Comunicación fluida en inglés y perder el miedo a exponer mis ideas a otras personas del equipo.</li>
+                </ul>
+
+                <h3>Estrategias de acción</h3>
+                <p>Para introducirme en la zona de miedo y llegar a la zona de aprendizaje aplicaré estas 3 estrategias:</p>
+                <ol>
+                    <li>Dejar un poco de lado el hobby del "PC Flipping" que ya se me hace repetitivo y me da pereza, y usar ese tiempo libre para forzarme a hacer proyectos de programación por mi cuenta.</li>
+                    <li>Obligarme a consumir tutoriales y documentación exclusivamente en inglés aunque al principio me cueste más entenderlo.</li>
+                    <li>Arriesgarme a hacer el curso de especialización en IA y Big Data (mi Ruta A), para dejar de ver la IA como una amenaza que me quita el trabajo y aprender a dominarla.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="dafo" class="tab-content">
+            <div class="card">
+                <h2>4. Mi potencial y mis metas</h2>
+                <p>Fuera del ámbito académico he aprendido muchas cosas, una de ellas fue la informática. Al principio de todo quería ser mecánico, hasta que un día por las súplicas de un amigo de montarme un ordenador para jugar a un videojuego terminé aceptando y allí fue cuando descubrí lo que de verdad me gustaba. Puede que me gustase en ese momento porque era lo único que sabía hacer, pero la verdad que aún sigo manteniéndolo como hobbie en mi tiempo libre.</p>
+                <p>Montar ordenadores y venderlos con un margen de beneficio, también conocido como "PC Flipping", es un hobbie que al principio lo hacía por diversión, pero a medida que se ha ido haciendo repetitivo ahora mismo incluso me da pereza o llego a odiarlo. Lo único que me mantiene realizándolo es el rendimiento económico que saco de ello, pero al fin y al cabo además del dinero ha sido una gran experiencia de aprendizaje a base de cometer errores.</p>
+                <p>En el periodo de 2 años tengo diferentes metas: terminar el ciclo, decidirme por qué ruta voy a seguir y en el mejor de los casos conseguir un buen trabajo relacionado con lo que he estudiado con el cual poder independizarme.</p>
+            </div>
+
+            <div class="card">
+                <h2>Mapa DAFO personal</h2>
+                <p>Aquí dejo mi análisis DAFO personal con los puntos que considero más importantes en mi situación actual:</p>
+                
+                <div class="dafo-grid">
+                    <div class="dafo-item deb">
+                        <h3 style="color: var(--danger-color); margin-top:0;">Debilidades</h3>
+                        <p>A veces soy un poco perezoso o pierdo la motivación cuando las cosas se vuelven muy monótonas y repetitivas. Además, mi nivel de inglés a la hora de hablarlo es mejorable y no tengo una presencia digital ni portfolio en internet para enseñarle a las empresas.</p>
+                        <p>Otra gran debilidad que quiero mejorar es a la vez no depender tanto de la IA porque me genera la sensación de que realmente estoy aprendiendo menos o la incertidumbre de que si de verdad me ha quedado claro.</p>
+                    </div>
+                    <div class="dafo-item for">
+                        <h3 style="color: var(--success-color); margin-top:0;">Fortalezas</h3>
+                        <p>Tengo una visión global muy completa del sector porque entiendo la máquina físicamente (soy técnico de telecos y sé de hardware) y también entiendo el software por el grado de DAM. Aprendo bastante rápido a base de cometer errores y soy realista y claro con el objetivo que quiero conseguir.</p>
+                    </div>
+                    <div class="dafo-item ame">
+                        <h3 style="color: var(--warning-color); margin-top:0;">Amenazas</h3>
+                        <p>Principalmente la Inteligencia Artificial quitando puestos de trabajo a los programadores junior y haciendo que la experiencia de las clases se quede atrasada. También es una amenaza el hecho de que sea un sector con muchísima demanda pero con una competencia brutal, lo que dificulta entrar sin experiencia previa.</p>
+                    </div>
+                    <div class="dafo-item opo">
+                        <h3 style="color: var(--primary-color); margin-top:0;">Oportunidades</h3>
+                        <p>Realizar el curso de especialización de IA y Big Data para darle la vuelta a mi mayor amenaza, o incluso la opción de dar un cambio radical y opositar a Mosso d'Esquadra, que aunque es un cambio de campo, me daría al 100% esa estabilidad económica que necesito para independizarme.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Miedos y Curiosidades</h2>
+                <p><strong>Miedos que me paralizan:</strong> El miedo principal que me frena bastante es pensar que estoy llegando demasiado tarde al sector, que no encontraré trabajo después de tanto estudiar y que me quedaré estancado sin poder empezar mi vida independiente.</p>
+                <p><strong>Curiosidades que me mueven:</strong> Por otro lado, la curiosidad que me mueve es entender realmente cómo funcionan los programas, la lógica que hay detrás de las cosas y la satisfacción de montar algo desde cero y que funcione.</p>
+                <p>Para enfrentar este miedo al mercado y a la IA, la idea que propongo es justamente no huir de ello, voy a intentar integrar la IA en mi día a día como estudiante. En lugar de pensar que ChatGPT me va a quitar el puesto, voy a obligarme a aprender a usarlo como asistente para programar más rápido, así cuando una empresa me pida resultados, verán que soy un perfil actualizado y no alguien que se ha quedado en el pasado.</p>
+            </div>
+        </section>
+
+        <section id="ple" class="tab-content">
+            <div class="card">
+                <h2>5. Mi ecosistema de aprendizaje (PLE)</h2>
+                <h3>Autoevaluación de mis competencias digitales</h3>
+                <ul>
+                    <li><strong>1. Información y alfabetización de datos</strong>
+                        <ul>
+                            <li>Navegar, buscar y filtrar información: Avanzado</li>
+                            <li>Evaluación de datos y contenido digital: Avanzado</li>
+                            <li>Gestión de datos y contenido digital: Avanzado</li>
+                        </ul>
+                    </li>
+                    <li><strong>2. Comunicación y colaboración</strong>
+                        <ul>
+                            <li>Interacción a través de tecnologías: Intermedio</li>
+                            <li>Compartir a través de tecnologías: Intermedio</li>
+                            <li>Participación ciudadana digital: Básico</li>
+                            <li>Colaboración mediante tecnologías: Intermedio</li>
+                            <li>Etiqueta: ???</li>
+                            <li>Gestión de la identidad digital: Básico (gairebé inexistent)</li>
+                        </ul>
+                    </li>
+                    <li><strong>3. Creación de contenidos digitales</strong>
+                        <ul>
+                            <li>Desarrollo de contenidos digitales: Avanzado</li>
+                            <li>Integración y reelaboración de contenidos: Intermedio</li>
+                            <li>Derechos de autor y licencias: Básico</li>
+                            <li>Programación: Intermedio (Incluso básico comparado con perfiles senior)</li>
+                        </ul>
+                    </li>
+                    <li><strong>4. Seguridad</strong>
+                        <ul>
+                            <li>Protección de dispositivos: Intermedio</li>
+                            <li>Protección de datos y privacidad: Intermedio</li>
+                            <li>Protección de salud y bienestar: Intermedio</li>
+                            <li>Protección del medio ambiente: Básico</li>
+                        </ul>
+                    </li>
+                    <li><strong>5. Solución de problemas</strong>
+                        <ul>
+                            <li>Solución de problemas técnicos: Avanzado</li>
+                            <li>Identificación de necesidades tecnológicas: Avanzado</li>
+                            <li>Uso creativo de tecnologías: Intermedio</li>
+                            <li>Identificación de lagunas digitales: Intermedio</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3>Reflexión sobre las competencias del sector</h3>
+                <p>En mi sector hay bastantes competencias que son muy importantes. El sector de la informática es muy amplio y hay muchos campos en los que especializarse (IT, programación, ciberseguridad, telecomunicaciones...). La competencia más importante es el dominio en el campo al que te dediques. Luego vienen otras competencias como la comunicación, organización y puntualidad. Aunque en informática pocas veces estés cara al cliente, trabajarás la mayoría del tiempo con compañeros. Sin comunicación el trabajo es ineficiente y afecta a todo el equipo. Lo mismo pasa con la organización, su falta desencadena retrasos y problemas internos.</p>
+
+                <h3>Autoevaluación de mis competencias lingüísticas</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Idioma / Nivel</th>
+                                <th>A1</th><th>A2</th><th>B1</th><th>B2</th><th>C1</th><th>C2</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Castellano (General)</strong></td><td></td><td></td><td></td><td></td><td></td><td>X</td></tr>
+                            <tr><td>Comprensión auditiva / lectura</td><td></td><td></td><td></td><td></td><td></td><td>X</td></tr>
+                            <tr><td>Interacción / Producción (Oral y Escrita)</td><td></td><td></td><td></td><td></td><td></td><td>X</td></tr>
+                            
+                            <tr><td><strong>Catalán (General)</strong></td><td></td><td></td><td></td><td></td><td>X</td><td></td></tr>
+                            <tr><td>Comprensión auditiva / lectura</td><td></td><td></td><td></td><td>X</td><td></td><td></td></tr>
+                            <tr><td>Interacción / Producción Oral</td><td></td><td></td><td></td><td>X</td><td></td><td></td></tr>
+                            <tr><td>Producción escrita</td><td></td><td></td><td></td><td></td><td>X</td><td></td></tr>
+                            
+                            <tr><td><strong>Inglés (General)</strong></td><td></td><td></td><td>X</td><td></td><td></td><td></td></tr>
+                            <tr><td>Comprensión auditiva / lectura</td><td></td><td></td><td>X</td><td></td><td></td><td></td></tr>
+                            <tr><td>Interacción / Producción Oral</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+                            <tr><td>Producción escrita</td><td></td><td></td><td>X</td><td></td><td></td><td></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>La verdad que con el castellano y el catalán no tengo ningún problema. Si decido opositar a Mosso d'Esquadra necesitaré tener el nivel C1 de catalán bien consolidado. Sin duda donde más necesito mejorar es en el inglés, sobre todo en la interacción y producción oral. Casi toda la documentación está en inglés y aunque lo leo bastante bien, a la hora de hablar me trabo bastante y me falta fluidez.</p>
+            </div>
+
+            <div class="card">
+                <h2>Organización del Aprendizaje</h2>
+                
+                <h3>Prioridades de necesidades y Objetivos</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Competencia digital</th>
+                                <th>Competencia lingüística</th>
+                                <th>Competencia específica del sector</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Aprender a usar la IA a mi favor para programar más rápido y no verla como una amenaza. (Objetivo: Integrar Copilot o ChatGPT en mi flujo de trabajo).</td>
+                                <td>Producción e interacción oral en Inglés. (Objetivo: Mejorar speaking y listening para conversar técnicamente sin quedarme en blanco).</td>
+                                <td>Especialización en lenguajes de backend o bases de datos (Big Data). (Objetivo: Dominar BDs por si sigo la Ruta A).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Organización del PLE</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Organización PLE</th>
+                                <th>Comp. 1 (IA y herramientas)</th>
+                                <th>Comp. 2 (Inglés)</th>
+                                <th>Comp. 3 (Big Data / Backend)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Recursos / Fuentes</strong></td>
+                                <td>ChatGPT, doc oficial, YouTube. VS Code con extensiones IA, GitHub.</td>
+                                <td>Podcasts tech en inglés, Reddit. Apps de idiomas o grabar voz.</td>
+                                <td>StackOverflow, doc SQL/Python, YouTube. Máquinas virtuales.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Colaboración</strong></td>
+                                <td>Servidores Discord de programación, GitHub.</td>
+                                <td>Discord gaming para hablar con nativos ("guiris").</td>
+                                <td>Trabajos de clase, repositorios compartidos en GitHub.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Planificación</strong></td>
+                                <td>1. Buscar info YouTube<br>2. Instalar extensiones VS Code<br>3. Comparar tiempos (IA vs sin IA)<br>4. Subir a GitHub</td>
+                                <td>1. Cambiar entorno (móvil, PC) a inglés.<br>2. Escuchar podcasts en transporte.<br>3. Discord para hablar.<br>4. Leer doc sin traducir.</td>
+                                <td>1. Buscar proyecto práctico DB.<br>2. Leer doc.<br>3. Picar código ensayo/error.<br>4. Usar foros/IA si me atasco y subir a GitHub.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tiempo / Lugar</strong></td>
+                                <td>Fines de semana (par de horas). Habitación, PC, VS Code.</td>
+                                <td>Diario (1 hora). Casa, transporte. Móvil, auriculares.</td>
+                                <td>3-4 horas/semana. Habitación/Clase. PC, VMs.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Evaluación</strong></td>
+                                <td>Ver si saco proyectos más rápido y con menos errores.</td>
+                                <td>Ver si entiendo vídeos sin subtítulos.</td>
+                                <td>Ver si la base de datos funciona sin errores de servidor.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="identidad" class="tab-content">
+            <div class="card">
+                <h2>6. Identidad digital y marca personal</h2>
+                
+                <h3>6.1 Estrategias para proteger tu identidad digital</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Aspectos</th>
+                                <th>Situación actual</th>
+                                <th>Aspectos por mejorar</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Información personal</strong></td>
+                                <td>Solo comparto cosas con mis amigos en redes personales, no tengo un perfil profesional.</td>
+                                <td>Debería separar lo personal de lo profesional, y empezar a mostrar que soy técnico de telecos y estudio DAM.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Redes sociales</strong></td>
+                                <td>Uso Instagram y Tik Tok para entretenimiento, LinkedIn lo tengo abandonado.</td>
+                                <td>Hacerme un perfil de LinkedIn en condiciones y empezar a agregar a compañeros de sector o empresas.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Actividades en línea</strong></td>
+                                <td>Suelo mirar foros de hardware pero no comento mucho, solo leo.</td>
+                                <td>Participar más activamente, subir mis proyectos de clase a GitHub para que queden públicos como portfolio.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Reputación en línea</strong></td>
+                                <td>Inexistente profesionalmente.</td>
+                                <td>Conseguir recomendaciones en LinkedIn de profes o amigos.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Gestión privacidad</strong></td>
+                                <td>Mis redes personales son privadas.</td>
+                                <td>Mantener las redes de ocio privadas y crear redes públicas solo para buscar trabajo.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Seguridad digital</strong></td>
+                                <td>Uso contraseñas seguras y verificación en dos pasos por lo aprendido en informática.</td>
+                                <td>Seguir así y no relajarme con las medidas de seguridad.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>6.2 Análisis de mi marca personal</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Aspectos</th>
+                                <th>Situación actual</th>
+                                <th>Mejoras propuestas</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Objetivo profesional</strong></td>
+                                <td>Terminar estudios, buscar trabajo estable e independizarme.</td>
+                                <td>Definir exactamente en qué quiero trabajar (IA, desarrollo o Mossos).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Propuesta de valor</strong></td>
+                                <td>Tengo conocimientos tanto de hardware como de software.</td>
+                                <td>Saber vender mejor esta ventaja, las empresas buscan perfiles completos.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Auditoría en línea</strong></td>
+                                <td>Si buscas mi nombre en Google no sale nada relevante.</td>
+                                <td>Que cuando busquen mi nombre salga mi LinkedIn y mi GitHub.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Imagen visual</strong></td>
+                                <td>No tengo fotos profesionales.</td>
+                                <td>Hacerme una foto con fondo neutro y profesional para LinkedIn.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Comunicaciones</strong></td>
+                                <td>Hablo de forma informal.</td>
+                                <td>Aprender a redactar correos más corporativos.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Contenidos</strong></td>
+                                <td>No subo nada.</td>
+                                <td>Podría hacer apps y subirlas como experiencia.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Reputación</strong></td>
+                                <td>Buena reputación general.</td>
+                                <td>Llevar esa buena reputación al mundo digital.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Aprendizaje continuo</strong></td>
+                                <td>Aprendo por mi cuenta pero a veces me da pereza y me limito, luego me arrepiento.</td>
+                                <td>Ser más disciplinado para no quedarme obsoleto y no arrepentirme.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Reflexión sobre mi Identidad Personal</h3>
+                <p>La considero más bien neutra tirando a inexistente en el ámbito profesional. No es negativa porque nunca he subido cosas perjudiciales a internet y siempre he sido cuidadoso con mi privacidad, pero el problema es que al no tener presencia digital, para las empresas a día de hoy es como si no existiera. Si aplico a una oferta de trabajo y los de RRHH me buscan para ver cómo programo y no encuentran nada, seguramente cojan al candidato que sí tiene un GitHub lleno de proyectos.</p>
+                <p><strong>¿Tengo una marca personal atractiva para la empleabilidad?</strong> Ahora mismo la verdad que no. Creo que tengo mucho potencial porque domino hardware y software, pero de nada sirve saber hacer todo esto si no lo muestro. Es algo que tengo que cambiar urgentemente, sobre todo viendo que hay tanta competencia y que la IA está apretando fuerte a los juniors.</p>
+            </div>
+        </section>
+
+        <section id="conclusiones" class="tab-content">
+            <div class="card conclusions">
+                <h2>7. Conclusiones finales</h2>
+                <p>Si tuviese que resumir en pocas palabras lo que me ha aportado este proyecto diría que ha sido como ponerme delante de un espejo y obligarme a mirarme de verdad, algo que no hago muy a menudo porque me cuesta pararme a reflexionar cuando tengo la cabeza ocupada con el día a día.</p>
+                
+                <p>Al empezar no tenía muy claro ni por dónde tirar ni si merecía la pena escribir todo esto, pero a medida que fui desarrollando cada apartado me di cuenta de que tenía muchas más cosas claras de lo que pensaba, y también muchas más cosas por trabajar de lo que me quería reconocer. El análisis DAFO, las zonas de confort y el PLE me han servido sobre todo para ordenar el caos que tenía en la cabeza, porque todo eso lo pensaba pero nunca lo había puesto en negro sobre blanco.</p>
+                
+                <p>Lo que más me ha removido ha sido enfrentarme al miedo que tengo al mercado laboral y a la IA. Antes de hacer este proyecto lo tenía como una amenaza constante de fondo que me generaba ansiedad sin que yo hiciera nada al respecto, y después de trabajarlo me he dado cuenta de que la única forma de combatirlo es actuar, no quejarse. Saber que mi mayor debilidad (la IA sustituyendo juniors) puede convertirse en mi mayor fortaleza si aprendo a dominarla es algo que me ha cambiado un poco la perspectiva.</p>
+                
+                <p>También me ha hecho ver que tengo una base bastante sólida para competir, no todo es tan negro como lo pintan los titulares. Entender tanto el hardware como el software es algo que no tiene todo el mundo y que tengo que empezar a vender mejor, porque de nada sirve tenerlo si lo tengo guardado y no lo muestro a nadie.</p>
+                
+                <p>En definitiva, este proyecto no me ha dado respuestas definitivas, sigo sin saber exactamente qué ruta voy a coger al terminar el ciclo, pero sí me ha dado algo igual de valioso: claridad sobre quién soy, qué tengo, qué me falta y hacia dónde quiero ir. Y eso, viniendo de alguien que empezó estas páginas sin saber muy bien qué escribir, ya es bastante.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
